@@ -1,0 +1,36 @@
+/* src/components/CalendarCustom.css */
+.react-calendar {
+  width: 100% !important;
+  border: none !important;
+  font-family: 'Inter', sans-serif;
+}
+
+.react-calendar__tile--now {
+  background: #f0f7ff !important;
+  color: #3b82f6 !important;
+  font-weight: bold;
+}
+
+/* El punto azul para días con eventos */
+.has-event {
+  position: relative;
+  font-weight: bold !important;
+  color: #1e40af !important;
+}
+
+.has-event::after {
+  content: '';
+  position: absolute;
+  bottom: 15%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 6px;
+  height: 6px;
+  background-color: #3b82f6;
+  border-radius: 50%;
+}
+
+.react-calendar__tile--active {
+  background: #3b82f6 !important;
+  border-radius: 10px;
+}
