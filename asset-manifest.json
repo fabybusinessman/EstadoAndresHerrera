@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/EstadoAndresHerrera/static/css/main.ffa706f9.css",
+    "main.js": "/EstadoAndresHerrera/static/js/main.5c4366c3.js",
+    "index.html": "/EstadoAndresHerrera/index.html",
+    "main.ffa706f9.css.map": "/EstadoAndresHerrera/static/css/main.ffa706f9.css.map",
+    "main.5c4366c3.js.map": "/EstadoAndresHerrera/static/js/main.5c4366c3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ffa706f9.css",
+    "static/js/main.5c4366c3.js"
+  ]
+}
